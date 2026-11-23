@@ -1,8 +1,8 @@
 # Accessibility contributors
 
-People who merged accessibility fixes into open source projects in the last 90 days, counted from 2026-08-18.
+People who merged accessibility fixes into open source projects in the last 90 days, counted from 2026-08-25.
 
-**38 fixes** by **23 people**. Regenerated every Monday from the GitHub API, so this list keeps moving.
+**19 fixes** by **14 people**. Regenerated every Monday from the GitHub API, so this list keeps moving.
 
 ## Outside contributors
 
@@ -10,24 +10,17 @@ Fixing accessibility in a project you do not maintain. This is the list this sit
 
 | # | Who | Fixes | Projects |
 | --- | --- | --- | --- |
-| 1 | [@JJC3321](https://github.com/JJC3321) | 9 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs), [OpenChemistry/avogadroapp](https://github.com/OpenChemistry/avogadroapp) |
-| 2 | [@jfrazx](https://github.com/jfrazx) | 4 | [BoardGamesEmpire/board-games-empire-client](https://github.com/BoardGamesEmpire/board-games-empire-client) |
-| 3 | [@twilco](https://github.com/twilco) | 2 | [WebKit/WebKit](https://github.com/WebKit/WebKit) |
-| 4 | [@08abhinav](https://github.com/08abhinav) | 1 | [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) |
-| 5 | [@AhmadAnzar](https://github.com/AhmadAnzar) | 1 | [nextcloud/tables](https://github.com/nextcloud/tables) |
-| 6 | [@CCimen](https://github.com/CCimen) | 1 | [eneo-ai/eneo](https://github.com/eneo-ai/eneo) |
-| 7 | [@DevonEast](https://github.com/DevonEast) | 1 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) |
-| 8 | [@hannahbergam](https://github.com/hannahbergam) | 1 | [code-dot-org/code-dot-org](https://github.com/code-dot-org/code-dot-org) |
-| 9 | [@harshalsp07](https://github.com/harshalsp07) | 1 | [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) |
-| 10 | [@kesteer](https://github.com/kesteer) | 1 | [kufu/smarthr-ui](https://github.com/kufu/smarthr-ui) |
-| 11 | [@LeleDallas](https://github.com/LeleDallas) | 1 | [pagopa/io-app](https://github.com/pagopa/io-app) |
-| 12 | [@myabc](https://github.com/myabc) | 1 | [opf/openproject](https://github.com/opf/openproject) |
-| 13 | [@orion-cengage](https://github.com/orion-cengage) | 1 | [cengage/react-magma](https://github.com/cengage/react-magma) |
-| 14 | [@serhiiyanhol-cengage](https://github.com/serhiiyanhol-cengage) | 1 | [cengage/react-magma](https://github.com/cengage/react-magma) |
-| 15 | [@Suyog241005](https://github.com/Suyog241005) | 1 | [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) |
-| 16 | [@versile2](https://github.com/versile2) | 1 | [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) |
-| 17 | [@vyncent-t](https://github.com/vyncent-t) | 1 | [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) |
-| 18 | [@yleclercq-pass](https://github.com/yleclercq-pass) | 1 | [pass-culture/pass-culture-app-native](https://github.com/pass-culture/pass-culture-app-native) |
+| 1 | [@jfrazx](https://github.com/jfrazx) | 3 | [BoardGamesEmpire/board-games-empire-client](https://github.com/BoardGamesEmpire/board-games-empire-client) |
+| 2 | [@Haxikowy](https://github.com/Haxikowy) | 2 | [handsontable/handsontable](https://github.com/handsontable/handsontable) |
+| 3 | [@myabc](https://github.com/myabc) | 2 | [opf/openproject](https://github.com/opf/openproject) |
+| 4 | [@cdumez](https://github.com/cdumez) | 1 | [WebKit/WebKit](https://github.com/WebKit/WebKit) |
+| 5 | [@cguerrero1205](https://github.com/cguerrero1205) | 1 | [primefaces/primefaces](https://github.com/primefaces/primefaces) |
+| 6 | [@coliff](https://github.com/coliff) | 1 | [twbs/bootstrap](https://github.com/twbs/bootstrap) |
+| 7 | [@Debaerdm](https://github.com/Debaerdm) | 1 | [AxaFrance/design-system](https://github.com/AxaFrance/design-system) |
+| 8 | [@jmankoff](https://github.com/jmankoff) | 1 | [a11yhood/a11yhood.github.io](https://github.com/a11yhood/a11yhood.github.io) |
+| 9 | [@MaxEriksson2000](https://github.com/MaxEriksson2000) | 1 | [eneo-ai/eneo](https://github.com/eneo-ai/eneo) |
+| 10 | [@noraleonte](https://github.com/noraleonte) | 1 | [mui/mui-x](https://github.com/mui/mui-x) |
+| 11 | [@ump45nose](https://github.com/ump45nose) | 1 | [twbs/bootstrap](https://github.com/twbs/bootstrap) |
 
 ## Maintainers
 
@@ -35,8 +28,6 @@ Keeping accessibility working in the projects they maintain. Listed separately r
 
 | # | Who | Fixes | Projects |
 | --- | --- | --- | --- |
-| 1 | [@lisalupi](https://github.com/lisalupi) | 3 | [scaleway/ultraviolet](https://github.com/scaleway/ultraviolet) |
-| 2 | [@sofyakurilova](https://github.com/sofyakurilova) | 2 | [google/testrun](https://github.com/google/testrun) |
-| 3 | [@adipasquale](https://github.com/adipasquale) | 1 | [betagouv/rdv-service-public](https://github.com/betagouv/rdv-service-public) |
-| 4 | [@oddhack](https://github.com/oddhack) | 1 | [KhronosGroup/Vulkan-Site](https://github.com/KhronosGroup/Vulkan-Site) |
-| 5 | [@verushkarossi](https://github.com/verushkarossi) | 1 | [assurance-maladie-digital/design-system-v3](https://github.com/assurance-maladie-digital/design-system-v3) |
+| 1 | [@purvas12](https://github.com/purvas12) | 2 | [Workday/canvas-kit](https://github.com/Workday/canvas-kit) |
+| 2 | [@KonradHoeffner](https://github.com/KonradHoeffner) | 1 | [snikproject/graph](https://github.com/snikproject/graph) |
+| 3 | [@magnusrand](https://github.com/magnusrand) | 1 | [entur/design-system](https://github.com/entur/design-system) |
