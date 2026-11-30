@@ -1,8 +1,8 @@
 # Accessibility contributors
 
-People who merged accessibility fixes into open source projects in the last 90 days, counted from 2026-08-25.
+People who merged accessibility fixes into open source projects in the last 90 days, counted from 2026-09-01.
 
-**19 fixes** by **14 people**. Regenerated every Monday from the GitHub API, so this list keeps moving.
+**23 fixes** by **17 people**. Regenerated every Monday from the GitHub API, so this list keeps moving.
 
 ## Outside contributors
 
@@ -10,17 +10,19 @@ Fixing accessibility in a project you do not maintain. This is the list this sit
 
 | # | Who | Fixes | Projects |
 | --- | --- | --- | --- |
-| 1 | [@jfrazx](https://github.com/jfrazx) | 3 | [BoardGamesEmpire/board-games-empire-client](https://github.com/BoardGamesEmpire/board-games-empire-client) |
-| 2 | [@Haxikowy](https://github.com/Haxikowy) | 2 | [handsontable/handsontable](https://github.com/handsontable/handsontable) |
-| 3 | [@myabc](https://github.com/myabc) | 2 | [opf/openproject](https://github.com/opf/openproject) |
-| 4 | [@cdumez](https://github.com/cdumez) | 1 | [WebKit/WebKit](https://github.com/WebKit/WebKit) |
-| 5 | [@cguerrero1205](https://github.com/cguerrero1205) | 1 | [primefaces/primefaces](https://github.com/primefaces/primefaces) |
-| 6 | [@coliff](https://github.com/coliff) | 1 | [twbs/bootstrap](https://github.com/twbs/bootstrap) |
-| 7 | [@Debaerdm](https://github.com/Debaerdm) | 1 | [AxaFrance/design-system](https://github.com/AxaFrance/design-system) |
-| 8 | [@jmankoff](https://github.com/jmankoff) | 1 | [a11yhood/a11yhood.github.io](https://github.com/a11yhood/a11yhood.github.io) |
-| 9 | [@MaxEriksson2000](https://github.com/MaxEriksson2000) | 1 | [eneo-ai/eneo](https://github.com/eneo-ai/eneo) |
-| 10 | [@noraleonte](https://github.com/noraleonte) | 1 | [mui/mui-x](https://github.com/mui/mui-x) |
-| 11 | [@ump45nose](https://github.com/ump45nose) | 1 | [twbs/bootstrap](https://github.com/twbs/bootstrap) |
+| 1 | [@jfrazx](https://github.com/jfrazx) | 5 | [BoardGamesEmpire/board-games-empire-client](https://github.com/BoardGamesEmpire/board-games-empire-client) |
+| 2 | [@yztutu](https://github.com/yztutu) | 2 | [autobrr/autobrr](https://github.com/autobrr/autobrr) |
+| 3 | [@annevk](https://github.com/annevk) | 1 | [WebKit/WebKit](https://github.com/WebKit/WebKit) |
+| 4 | [@bjarnef](https://github.com/bjarnef) | 1 | [umbraco/Umbraco.UI](https://github.com/umbraco/Umbraco.UI) |
+| 5 | [@Borreg0](https://github.com/Borreg0) | 1 | [OpenSlides/openslides-client](https://github.com/OpenSlides/openslides-client) |
+| 6 | [@cdumez](https://github.com/cdumez) | 1 | [WebKit/WebKit](https://github.com/WebKit/WebKit) |
+| 7 | [@emirtkgz](https://github.com/emirtkgz) | 1 | [OpenChemistry/avogadrolibs](https://github.com/OpenChemistry/avogadrolibs) |
+| 8 | [@iamtanishqjain](https://github.com/iamtanishqjain) | 1 | [ruxailab/RUXAILAB](https://github.com/ruxailab/RUXAILAB) |
+| 9 | [@jay23606](https://github.com/jay23606) | 1 | [nomadicmehul/CloudCaptain](https://github.com/nomadicmehul/CloudCaptain) |
+| 10 | [@Marve10s](https://github.com/Marve10s) | 1 | [mui/material-ui](https://github.com/mui/material-ui) |
+| 11 | [@minorninth](https://github.com/minorninth) | 1 | [WebKit/WebKit](https://github.com/WebKit/WebKit) |
+| 12 | [@ShalomDee](https://github.com/ShalomDee) | 1 | [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) |
+| 13 | [@tallulahkay](https://github.com/tallulahkay) | 1 | [civiform/civiform](https://github.com/civiform/civiform) |
 
 ## Maintainers
 
@@ -28,6 +30,7 @@ Keeping accessibility working in the projects they maintain. Listed separately r
 
 | # | Who | Fixes | Projects |
 | --- | --- | --- | --- |
-| 1 | [@purvas12](https://github.com/purvas12) | 2 | [Workday/canvas-kit](https://github.com/Workday/canvas-kit) |
-| 2 | [@KonradHoeffner](https://github.com/KonradHoeffner) | 1 | [snikproject/graph](https://github.com/snikproject/graph) |
-| 3 | [@magnusrand](https://github.com/magnusrand) | 1 | [entur/design-system](https://github.com/entur/design-system) |
+| 1 | [@mflauti](https://github.com/mflauti) | 2 | [pagopa/mui-italia](https://github.com/pagopa/mui-italia) |
+| 2 | [@lexoliu](https://github.com/lexoliu) | 1 | [water-rs/waterui](https://github.com/water-rs/waterui) |
+| 3 | [@Ovgodd](https://github.com/Ovgodd) | 1 | [suitenumerique/docs](https://github.com/suitenumerique/docs) |
+| 4 | [@williamjstanton](https://github.com/williamjstanton) | 1 | [Workday/canvas-kit](https://github.com/Workday/canvas-kit) |
